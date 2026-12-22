@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout sources
-      uses: actions/checkout@v6
+      uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
     - name: Setup Gradle
       uses: gradle/actions/setup-gradle@v6
@@ -20,7 +20,7 @@ jobs:
       run: ./gradlew test
 
     - name: Upload test results artefacts
-      uses: actions/upload-artifact@v7
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
       if: success() || failure()
       with:
         name: unit-test-results
